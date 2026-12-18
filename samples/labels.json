@@ -1,0 +1,61 @@
+{
+  "inv_01_clean": {
+    "expected_issues": [],
+    "fields": {"vendor_name": "COBALT RIDGE FASTENERS LLC", "invoice_number": "CRF-20931", "invoice_date": "2026-10-05",
+      "due_date": "2026-11-04", "currency": "USD", "po_number": "PO-55120",
+      "line_items": [
+        {"description": "Hex cap screw 3/8-16 x 1-1/2, box/100", "quantity": 10, "unit_price": 42.50, "amount": 425.00},
+        {"description": "Flat washer 3/8 zinc, box/500", "quantity": 6, "unit_price": 38.00, "amount": 228.00},
+        {"description": "Nylon insert lock nut 3/8, box/100", "quantity": 8, "unit_price": 51.25, "amount": 410.00}],
+      "subtotal": 1063.00, "tax": 77.07, "total": 1140.07, "unreadable_fields": []}
+  },
+  "inv_02_bad_math": {
+    "expected_issues": ["total_mismatch"],
+    "fields": {"vendor_name": "Prairie Line Hydraulics", "invoice_number": "PLH-7781", "invoice_date": "2026-10-07",
+      "due_date": "2026-11-21", "currency": "USD", "po_number": "PO-55121",
+      "line_items": [
+        {"description": "Hydraulic cylinder 2in bore x 12in stroke", "quantity": 4, "unit_price": 615.00, "amount": 2460.00},
+        {"description": "Hose assembly 1/2in x 36in", "quantity": 20, "unit_price": 48.00, "amount": 960.00},
+        {"description": "Return filter element 10 micron", "quantity": 12, "unit_price": 37.00, "amount": 444.00}],
+      "subtotal": 3864.00, "tax": 280.14, "total": 4244.14, "unreadable_fields": []}
+  },
+  "inv_03_unknown_vendor": {
+    "expected_issues": ["unknown_vendor", "missing_po"],
+    "fields": {"vendor_name": "BLUE HERON INDUSTRIAL SUPPLY", "invoice_number": "BH-0042", "invoice_date": "2026-10-08",
+      "due_date": "2026-11-07", "currency": "USD", "po_number": null,
+      "line_items": [
+        {"description": "Safety gloves, cut level A4, pair", "quantity": 50, "unit_price": 6.90, "amount": 345.00},
+        {"description": "Ear plugs, box of 200", "quantity": 4, "unit_price": 24.00, "amount": 96.00}],
+      "subtotal": 441.00, "tax": 31.97, "total": 472.97, "unreadable_fields": []}
+  },
+  "inv_04_over_po": {
+    "expected_issues": ["over_po_amount"],
+    "fields": {"vendor_name": "SUMMIT VALVE CO.", "invoice_number": "SV-11872", "invoice_date": "2026-10-09",
+      "due_date": "2026-11-08", "currency": "USD", "po_number": "PO-55122",
+      "line_items": [
+        {"description": "Ball valve 1in 316SS full port", "quantity": 30, "unit_price": 58.00, "amount": 1740.00},
+        {"description": "Ball valve 3/4in brass full port", "quantity": 25, "unit_price": 19.00, "amount": 475.00},
+        {"description": "Gate valve 2in cast iron", "quantity": 4, "unit_price": 112.00, "amount": 448.00}],
+      "subtotal": 2663.00, "tax": 193.07, "total": 2856.07, "unreadable_fields": []}
+  },
+  "inv_05_closed_po": {
+    "expected_issues": ["po_not_open"],
+    "fields": {"vendor_name": "Harbor Gasket Supply", "invoice_number": "HGS-3310", "invoice_date": "2026-10-10",
+      "due_date": "2026-10-25", "currency": "USD", "po_number": "PO-55123",
+      "line_items": [
+        {"description": "Flange gasket 2in 150lb", "quantity": 40, "unit_price": 2.40, "amount": 96.00},
+        {"description": "Flange gasket 3in 150lb", "quantity": 40, "unit_price": 3.20, "amount": 128.00},
+        {"description": "O-ring kit AS568", "quantity": 2, "unit_price": 89.50, "amount": 179.00}],
+      "subtotal": 403.00, "tax": 29.22, "total": 432.22, "unreadable_fields": []}
+  },
+  "inv_06_duplicate": {
+    "expected_issues": ["duplicate_invoice"],
+    "fields": {"vendor_name": "COBALT RIDGE FASTENERS LLC", "invoice_number": "CRF-20931", "invoice_date": "2026-10-05",
+      "due_date": "2026-11-04", "currency": "USD", "po_number": "PO-55120",
+      "line_items": [
+        {"description": "Hex cap screw 3/8-16 x 1-1/2, box/100", "quantity": 10, "unit_price": 42.50, "amount": 425.00},
+        {"description": "Flat washer 3/8 zinc, box/500", "quantity": 6, "unit_price": 38.00, "amount": 228.00},
+        {"description": "Nylon insert lock nut 3/8, box/100", "quantity": 8, "unit_price": 51.25, "amount": 410.00}],
+      "subtotal": 1063.00, "tax": 77.07, "total": 1140.07, "unreadable_fields": []}
+  }
+}

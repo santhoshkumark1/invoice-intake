@@ -1,0 +1,10 @@
+Prairie Line Hydraulics  |  Invoice PLH-7781
+Invoice date 10/07/2026   Due 11/21/2026   Customer PO PO-55121
+
+1. Hydraulic cylinder 2in bore x 12in stroke   qty 4  @ 615.00 = 2460.00
+2. Hose assembly 1/2in x 36in                  qty 20 @ 48.00  =  960.00
+3. Return filter element 10 micron             qty 12 @ 37.00  =  444.00
+
+Subtotal: 3864.00
+Sales tax: 280.14
+Amount due: 4244.14 USD

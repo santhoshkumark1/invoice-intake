@@ -1,0 +1,5 @@
+po_number,vendor_id,approved_amount,status
+PO-55120,V100,1500.00,open
+PO-55121,V200,8200.00,open
+PO-55122,V300,2400.00,open
+PO-55123,V400,640.00,closed

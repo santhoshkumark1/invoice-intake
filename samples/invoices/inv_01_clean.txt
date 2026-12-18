@@ -1,0 +1,15 @@
+COBALT RIDGE FASTENERS LLC
+1180 Industrial Pkwy, Joliet IL
+
+INVOICE #  CRF-20931
+Date: 2026-10-05        Terms: Net 30        Due: 2026-11-04
+Bill to: Acme Plant Services          PO: PO-55120
+
+Item                                   Qty    Unit     Amount
+Hex cap screw 3/8-16 x 1-1/2, box/100   10    42.50    425.00
+Flat washer 3/8 zinc, box/500            6    38.00    228.00
+Nylon insert lock nut 3/8, box/100       8    51.25    410.00
+
+                                   Subtotal         1063.00
+                                   Tax (7.25%)        77.07
+                                   TOTAL USD        1140.07
